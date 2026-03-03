@@ -28,7 +28,7 @@ public class Customer {
     @Column(nullable = false,unique = true, length = 150)
     private String email;
 
-    @Column(nullable = false, updatable = false)
+    @Column(name = "created_at", nullable = false)
     private Instant createAt;
 
     @OneToOne(cascade = CascadeType.ALL)

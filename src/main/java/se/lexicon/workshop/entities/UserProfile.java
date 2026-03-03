@@ -6,6 +6,7 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+
 @Getter
 @Setter
 @AllArgsConstructor
@@ -23,4 +24,7 @@ public class UserProfile {
     private String phoneNumber;
     @Column(length = 500)
     private String bio;
+
+    @OneToOne(mappedBy = "userProfile", fetch = FetchType.LAZY)
+    private Customer customer;
 }
