@@ -23,4 +23,7 @@ public class Address {
     @Column(name ="zip_code", nullable = false)
     private String zipcode;
 
+    public void getZipCode() {
+
+    }
 }
